@@ -20,4 +20,4 @@ When a podcast episode is updated in WordPress, the information will sync back t
 ## Manual Sync
 The above sync can be triggered manually by going to Posts > Podcasts and then checking the "Fetch Episodes" checkbox and saving.
 
-![Trigger Sync](https://cl.ly/3u1b3c3H2J1R)
+![Trigger Sync](https://cl.ly/3u1b3c3H2J1R/[e6e6fd22d049af4f8eb5764a7609261a]_Image%202018-05-29%20at%2010.40.47%20AM.png)
