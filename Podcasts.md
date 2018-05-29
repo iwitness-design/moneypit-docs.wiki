@@ -17,7 +17,7 @@ When a podcast episode is updated in WordPress, the information will sync back t
 * Post Excerpt => Episode Summary
 * Post ID => Episode External ID
 
-## Manual Syn
+## Manual Sync
 The above sync can be triggered manually by going to Posts > Podcasts and then checking the "Fetch Episodes" checkbox and saving.
 
-![](https://cl.ly/3u1b3c3H2J1R)
+![Trigger Sync](https://cl.ly/3u1b3c3H2J1R)
