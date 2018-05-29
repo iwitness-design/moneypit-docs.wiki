@@ -1,3 +1,5 @@
+**These settings are only available on the production site to prevent sync issues with Megaphone.**
+
 ## Automatic Sync with Megaphone
 
 ### From Megaphone
