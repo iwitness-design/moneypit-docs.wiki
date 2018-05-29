@@ -1,9 +1,10 @@
 **These settings are only available on the production site to prevent sync issues with Megaphone.**
 
 ## Automatic Sync with Megaphone
+_The code for the following functionality can be found in https://github.com/iwitness-design/moneypit/tree/master/wp-content/themes/moneypit/inc/Podcast_
 
 ### From Megaphone
-MoneyPit.com will automatically pull episodes from Megaphone that have been modified in the past week. The process runs ever hour to catch any changes that have been made. When a change has been made or a new episode has been added, MoneyPit.com will pull the episode information and will sync the following information:
+Every hour MoneyPit.com will automatically pull episodes from Megaphone that have been modified in the past week. The process runs ever hour to catch any changes that have been made. When a change has been made or a new episode has been added, MoneyPit.com will pull the episode information and will sync the following information:
 
 * Episode Title => Post Title & stored to meta > `radio_title`
 * Episode Summary => Post Excerpt
